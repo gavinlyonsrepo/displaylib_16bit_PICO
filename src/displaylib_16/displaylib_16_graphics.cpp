@@ -25,7 +25,13 @@ displaylib_16_graphics::displaylib_16_graphics() {}
 void displaylib_16_graphics ::drawPixel(uint16_t x, uint16_t y, uint16_t color)
 {
 	if ((x >= _width) || (y >= _height))
+	{
+		if(DisLib16::isDebugMode()){
+			printf("Error drawPixel: Out of screen bounds\r\n");
+			printf("x: %d, y: %d, width: %d, height: %d\r\n", x, y, _width, _height);	
+		}
 		return;
+	}
 #ifdef dislib16_ADVANCED_SCREEN_BUFFER_ENABLE
 	// Calculate the index in the buffer
 	size_t index = (y * _width + x) * 2; // 2 bytes per pixel for RGB565

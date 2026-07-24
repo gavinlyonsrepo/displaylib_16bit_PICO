@@ -42,8 +42,6 @@ int main(void)
 		return -1;
 	Test1();
 	TestBitmap();
-	//TestBitmapFPS();
-	//TestTextFPS();
 	EndTests();
 }
 // *** End OF MAIN **
@@ -147,7 +145,7 @@ void TestBitmap(void)
 	ScreenReset();
 	// Bitmap 16-bit
 	printf("Bitmap 16-bit\n");
-	myOLED.drawBitmap16Data(10, 10, sPosterImage, 80, 48);
+	myOLED.drawBitmap16Data(0, 0, sPosterImage, 80, 48);
 	ScreenReset();
 }
 

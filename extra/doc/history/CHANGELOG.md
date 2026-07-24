@@ -70,5 +70,15 @@
   * Get codebase to pass cppcheck and add cppcheck CI workflow
   * STT735 addded support for 80x160 varient (see github issue #15)
 
-* Version Next (NOTE, changes in repository but not in a release yet)
-  * Added new font see PR #16 on github
+* Version 2.7.0 July 2026
+  * Minor update brought in PR #16 & PR #17 from github.
+  * See PR #16 on github: Added new font.
+  * See PR #17 on github: Fixed (-1,-1) pixel offset in drawSpriteData()
+    and the buffered branch of
+    drawBitmap16Data() (dislib16_ADVANCED_SCREEN_BUFFER_ENABLE),
+    Sprites and buffered 16-bit bitmaps were previously drawn one pixel up
+    and to the left of the requested (x,y) origin. They now land exactly on
+    the coordinate passed in.
+    Breaking change: if your code was compensating for the old offset
+    (e.g. passing x+1, y+1 to land where you wanted), remove that
+    compensation — the origin is now correct as documented.
