@@ -150,6 +150,7 @@ void NV3007_TFT::TFTNV3007Initialize()
 	}else{
 		TFTHWSPIInitialize();
 	}
+	TFTcheckGeometry();
 	TFTInitSequence();
 }
 
