@@ -58,6 +58,7 @@ for the Raspberry PI PICO.
 | GC9A01 | 16 bit Colour Graphic TFT LCD | SPI HW & SW | [Readme](extra/doc/gc9a01/README.md) |
 | GC9D01 | 16 bit Colour Graphic TFT LCD | SPI HW & SW | [Readme](extra/doc/gc9d01/README.md) |
 | GC9107 | 16 bit Colour Graphic TFT LCD | SPI HW & SW | [Readme](extra/doc/gc9107/README.md) |
+| NV3007 | 16 bit Colour Graphic TFT LCD | SPI HW & SW | [Readme](extra/doc/nv3007/README.md) |
 
 ### API Documentation
 

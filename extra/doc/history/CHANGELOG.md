@@ -82,3 +82,6 @@
     Breaking change: if your code was compensating for the old offset
     (e.g. passing x+1, y+1 to land where you wanted), remove that
     compensation — the origin is now correct as documented.
+
+* Version 2.8.0 November 2026
+  * Added support for NV3007 TFT LCD.
