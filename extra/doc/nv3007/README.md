@@ -124,7 +124,7 @@ the new values are only used at the next TFTsetRotation call.
 
 Width and height are the portrait panel size passed at setup (142 and 428).
 
-[![ offsets ](https://github.com/gavinlyonsrepo/NV3007_TFT/blob/main/extras/images/nv3007_offsets.png)](https://github.com/gavinlyonsrepo/NV3007_TFT/blob/main/extras/images/nv3007_offsets.png)
+[![ offsets pic](https://github.com/gavinlyonsrepo/NV3007_LTSM/blob/main/extras/images/nv3007_offsets.png)](https://github.com/gavinlyonsrepo/NV3007_LTSM/blob/main/extras/images/nv3007_offsets.png)
 
 ### Panel selection
 
@@ -151,7 +151,7 @@ Define exactly ONE panel:
 
 ## Hardware
 
-[![ display pic ](https://github.com/gavinlyonsrepo/NV3007_TFT/blob/main/extras/images/nv3007all.jpg)](https://github.com/gavinlyonsrepo/NV3007_TFT/blob/main/extras/images/nv3007all.jpg)
+[![ display pic ](https://github.com/gavinlyonsrepo/NV3007_LTSM/blob/main/extras/images/nv3007all.jpg)](https://github.com/gavinlyonsrepo/NV3007_LTSM/blob/main/extras/images/nv3007all.jpg)
 
 Connections as setup in main.cpp test file.
 
