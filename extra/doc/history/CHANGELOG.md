@@ -85,3 +85,8 @@
 
 * Version 2.8.0 November 2026
   * Added support for NV3007 TFT LCD.
+
+* Version 2.8.1 December 2026
+  * Changed _speedSPIKHz from uint16_t to uint32_t see github issue #18
+  * [link](https://github.com/gavinlyonsrepo/displaylib_16bit_PICO/issues/18)
+  * uint16_t overflow in _speedSPIKHz for SPI speeds > 65.535 MHz on Pico 2 (RP2350)

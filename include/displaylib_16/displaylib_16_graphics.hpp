@@ -161,7 +161,7 @@ protected:
 protected:
 	bool _hardwareSPI = false;			  /**< True for Hardware SPI on , false for Software SPI on*/
 	spi_inst_t *_pspiInterface = nullptr; /**< SPI instance pointer*/
-	uint16_t _speedSPIKHz = 0;		      /**< SPI speed value in kilohertz*/
+	uint32_t _speedSPIKHz = 0;		      /**< SPI speed value in kilohertz*/
 	uint16_t _SWSPIGPIODelay = 0;    	  /**< uS GPIO Communications delay, SW SPI ONLY */
 	// text variables
 	bool _textwrap = true;			/**< wrap text around the screen on overflow*/
